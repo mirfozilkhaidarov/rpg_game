@@ -39,7 +39,15 @@ while P1["hp"] > 0 and P2["hp"] > 0:
         break
 
 
-    attack (P2, P1)
+    choice = random.randint(1, 2)
+
+    if choice == 1:
+        attack(P2, P1)
+    else:
+        heal(P2)
+
+    
+    
 
     if P1 ["hp"] <= 0:
         print("Game Over! ")
