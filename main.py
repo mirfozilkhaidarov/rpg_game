@@ -7,6 +7,8 @@ def attack(attacker, defender):
 
 def heal(target, amount = 20):
     target ["hp"] += amount
+    if target ["hp"] > 100:
+        target ["hp"] = 100
     print (f"{target ["name"]} health up for {amount}")  
 
 
