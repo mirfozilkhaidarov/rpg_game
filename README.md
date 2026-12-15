@@ -1,0 +1,1 @@
+The game has two main characters. They can attack each other or heal themselves. As a player, you can choose to attack your opponent or restore your health. The amount of damage is randomly determined, and healing restores up to 20 health points. Your opponent randomly chooses betweeen attacking and healing. The game ends when on of the characters runs out of health.  
