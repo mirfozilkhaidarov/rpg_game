@@ -2,6 +2,10 @@ import random
 
 def attack(attacker, defender):
     dmg = random.randint(10, 25)
+
+    if dmg >= 22:
+        dmg *= 2
+        print("CRITICAL HIT!!!")
     defender ["hp"] -= dmg
     print (f"{attacker ["name"]} hit {defender ["name"]} damage was {dmg} hp" )
 
